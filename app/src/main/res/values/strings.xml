@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CodeLingua</string>
+    <string name="languages_title">Choose a Programming Language</string>
+    <string name="languages_subtitle">Pick a language to explore curated topics.</string>
+    <string name="java">Java</string>
+    <string name="python">Python</string>
+    <string name="kotlin">Kotlin</string>
+    <string name="cpp">C++</string>
+    <string name="c_language">C</string>
+    <string name="open_topics">Open topics</string>
+    <string name="topics_title">Topics</string>
+    <string name="topics_subtitle_default">Select a language from the previous screen.</string>
+    <string name="topics_subtitle_for_language">Explore core %1$s topics below.</string>
+    <string name="detail_title">Topic Detail</string>
+    <string name="topic_code_label">Code Example</string>
+    <string name="topic_not_found">Topic not found.</string>
+    <string name="topic_code_not_available">Code snippet not available for this topic yet.</string>
+    <string name="output_quiz_cta">Quick output quiz</string>
+    <string name="output_quiz_choose_language_title">Choose language</string>
+    <string name="output_quiz_screen_title">Output quiz</string>
+    <string name="output_quiz_language_label">Language: %1$s</string>
+    <string name="output_quiz_unknown_language">Unknown</string>
+    <string name="output_quiz_default_question">What will be the output?</string>
+    <string name="output_quiz_load_error">Could not load quiz for this language.</string>
+    <string name="quiz_mcq_cta">Topic quiz (MCQ)</string>
+    <string name="quiz_choose_language_title">Choose language for quiz</string>
+    <string name="quiz_screen_title">Quiz</string>
+    <string name="quiz_language_label">Language: %1$s</string>
+    <string name="quiz_progress">Question %1$d of %2$d</string>
+    <string name="quiz_next">Next</string>
+    <string name="quiz_see_results">See results</string>
+    <string name="quiz_done">Done</string>
+    <string name="quiz_retry">Try again</string>
+    <string name="quiz_result_title">Quiz complete</string>
+    <string name="quiz_result_score">You scored %1$d out of %2$d.</string>
+    <string name="quiz_feedback_correct">Correct.</string>
+    <string name="quiz_feedback_wrong">Wrong. The answer was: %1$s</string>
+    <string name="quiz_load_error">No quiz questions found for this language.</string>
+    <string name="quiz_finished">Finished</string>
+    <string name="main_topic_progress_format">%1$d / %2$d topics</string>
+</resources>

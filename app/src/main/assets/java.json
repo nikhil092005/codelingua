@@ -1,0 +1,20 @@
+{
+  "language": "Java",
+  "topics": [
+    {
+      "title": "Loops",
+      "description": "Loops repeat a block of code while a condition is true or for a fixed number of times.",
+      "code": "for (int i = 0; i < 5; i++) {\n    System.out.println(i);\n}"
+    },
+    {
+      "title": "Classes and Objects",
+      "description": "A class is a blueprint and an object is an instance created from that blueprint.",
+      "code": "class Car {\n    String model;\n\n    Car(String model) {\n        this.model = model;\n    }\n}"
+    },
+    {
+      "title": "Methods",
+      "description": "Methods define reusable behavior and can receive parameters and return values.",
+      "code": "int add(int a, int b) {\n    return a + b;\n}"
+    }
+  ]
+}

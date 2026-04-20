@@ -1,0 +1,20 @@
+{
+  "language": "C++",
+  "topics": [
+    {
+      "title": "Loops",
+      "description": "C++ loops run code repeatedly using for, while, or do-while constructs.",
+      "code": "for (int i = 0; i < 5; i++) {\n    std::cout << i << std::endl;\n}"
+    },
+    {
+      "title": "Functions",
+      "description": "Functions split logic into reusable blocks and can return typed values.",
+      "code": "int add(int a, int b) {\n    return a + b;\n}"
+    },
+    {
+      "title": "Vectors",
+      "description": "std::vector is a dynamic array that grows automatically as elements are added.",
+      "code": "#include <vector>\nstd::vector<int> nums = {1, 2, 3};\nnums.push_back(4);"
+    }
+  ]
+}

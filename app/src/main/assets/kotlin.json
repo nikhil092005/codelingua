@@ -1,0 +1,20 @@
+{
+  "language": "Kotlin",
+  "topics": [
+    {
+      "title": "Loops",
+      "description": "Kotlin supports range-based and collection-based iteration.",
+      "code": "for (i in 0 until 5) {\n    println(i)\n}"
+    },
+    {
+      "title": "Functions",
+      "description": "Functions are declared with fun and can return values or be expression-based.",
+      "code": "fun add(a: Int, b: Int): Int {\n    return a + b\n}"
+    },
+    {
+      "title": "Data Classes",
+      "description": "Data classes are concise containers for immutable or mutable structured data.",
+      "code": "data class User(val id: Int, val name: String)"
+    }
+  ]
+}

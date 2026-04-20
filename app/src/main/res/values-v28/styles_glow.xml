@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.CodeLingua.Button.Tonal" parent="Widget.CodeLingua.Button.Tonal.Base">
+        <item name="android:outlineSpotShadowColor">@color/button_shadow_primary</item>
+        <item name="android:outlineAmbientShadowColor">@color/button_shadow_primary</item>
+    </style>
+</resources>

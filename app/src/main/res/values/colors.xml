@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#00C2FF</color>
+    <color name="on_primary">#001823</color>
+    <color name="primary_container">#06314A</color>
+    <color name="on_primary_container">#A9E8FF</color>
+
+    <color name="secondary">#39FFB6</color>
+    <color name="on_secondary">#002819</color>
+    <color name="secondary_container">#063F2D</color>
+    <color name="on_secondary_container">#A8FFD9</color>
+
+    <color name="background">#0D1117</color>
+    <color name="on_background">#E6EDF3</color>
+    <color name="surface">#0D1117</color>
+    <color name="on_surface">#E6EDF3</color>
+    <color name="surface_variant">#161B22</color>
+    <color name="on_surface_variant">#9DA7B3</color>
+    <color name="surface_container">#131A23</color>
+    <color name="surface_container_high">#1B2430</color>
+
+    <color name="outline">#2B3440</color>
+    <color name="outline_variant">#222B36</color>
+
+    <color name="quiz_answer_correct">#39FFB6</color>
+    <color name="quiz_answer_wrong">#FF6B6B</color>
+    <color name="quiz_correct_fill">#0F2E24</color>
+    <color name="quiz_wrong_fill">#2E1518</color>
+
+    <color name="primary_glow_stroke">#4D00C2FF</color>
+    <color name="outlined_button_stroke">#6639FFB6</color>
+    <color name="button_shadow_primary">#5900C2FF</color>
+</resources>

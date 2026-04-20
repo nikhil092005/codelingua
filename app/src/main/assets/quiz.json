@@ -1,0 +1,104 @@
+{
+  "quizzes": [
+    {
+      "language": "Java",
+      "mcqs": [
+        {
+          "question": "Which keyword is used to define a class in Java?",
+          "options": ["function", "class", "struct", "object"],
+          "answer": "class"
+        },
+        {
+          "question": "What is the valid entry point method signature in Java?",
+          "options": ["void main()", "public static void main(String[] args)", "int main()", "start()"],
+          "answer": "public static void main(String[] args)"
+        },
+        {
+          "question": "Which loop is best when the number of iterations is known?",
+          "options": ["for", "while", "do-while", "switch"],
+          "answer": "for"
+        }
+      ]
+    },
+    {
+      "language": "Python",
+      "mcqs": [
+        {
+          "question": "Which symbol starts a comment in Python?",
+          "options": ["//", "#", "/*", "--"],
+          "answer": "#"
+        },
+        {
+          "question": "What does len([1, 2, 3]) return?",
+          "options": ["2", "3", "4", "Error"],
+          "answer": "3"
+        },
+        {
+          "question": "Which keyword is used to define a function in Python?",
+          "options": ["func", "define", "def", "fun"],
+          "answer": "def"
+        }
+      ]
+    },
+    {
+      "language": "Kotlin",
+      "mcqs": [
+        {
+          "question": "Which keyword declares a read-only variable in Kotlin?",
+          "options": ["var", "let", "val", "const"],
+          "answer": "val"
+        },
+        {
+          "question": "Which function prints a line in Kotlin?",
+          "options": ["echo()", "println()", "printLine()", "console.log()"],
+          "answer": "println()"
+        },
+        {
+          "question": "What is Kotlin's nullable type marker?",
+          "options": ["!", "?", "*", "#"],
+          "answer": "?"
+        }
+      ]
+    },
+    {
+      "language": "C++",
+      "mcqs": [
+        {
+          "question": "Which header is commonly used for input and output streams?",
+          "options": ["<stdio.h>", "<iostream>", "<string>", "<math.h>"],
+          "answer": "<iostream>"
+        },
+        {
+          "question": "What is the scope resolution operator in C++?",
+          "options": [":", "::", ".", "->"],
+          "answer": "::"
+        },
+        {
+          "question": "Which container is a dynamic array in C++ STL?",
+          "options": ["array", "vector", "set", "map"],
+          "answer": "vector"
+        }
+      ]
+    },
+    {
+      "language": "C",
+      "mcqs": [
+        {
+          "question": "Which function is commonly used to print formatted output in C?",
+          "options": ["print()", "cout", "printf()", "echo()"],
+          "answer": "printf()"
+        },
+        {
+          "question": "Which operator is used to get the address of a variable?",
+          "options": ["*", "&", "%", "@"],
+          "answer": "&"
+        },
+        {
+          "question": "Which file extension is used for C source files?",
+          "options": [".cpp", ".kt", ".c", ".py"],
+          "answer": ".c"
+        }
+      ]
+    }
+  ]
+}

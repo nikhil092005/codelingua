@@ -1,0 +1,20 @@
+{
+  "language": "Python",
+  "topics": [
+    {
+      "title": "Loops",
+      "description": "Python loops iterate over sequences or run while a condition remains true.",
+      "code": "for i in range(5):\n    print(i)"
+    },
+    {
+      "title": "Functions",
+      "description": "Functions help organize reusable logic and can accept arguments.",
+      "code": "def add(a, b):\n    return a + b"
+    },
+    {
+      "title": "Lists",
+      "description": "Lists are ordered, mutable collections that can store multiple values.",
+      "code": "numbers = [1, 2, 3]\nnumbers.append(4)\nprint(numbers)"
+    }
+  ]
+}

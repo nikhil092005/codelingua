@@ -1,0 +1,39 @@
+{
+  "quizzes": [
+    {
+      "language": "Java",
+      "codeSnippet": "int x = 2;\nint y = 3;\nSystem.out.println(x + y);",
+      "question": "What will be the output?",
+      "options": ["5", "23", "6", "Error"],
+      "correctAnswer": "5"
+    },
+    {
+      "language": "Python",
+      "codeSnippet": "a = 10\nb = 2\nprint(a // b)",
+      "question": "What will be the output?",
+      "options": ["5.0", "5", "20", "Error"],
+      "correctAnswer": "5"
+    },
+    {
+      "language": "Kotlin",
+      "codeSnippet": "val s = \"ab\"\nprintln(s.repeat(2))",
+      "question": "What will be the output?",
+      "options": ["abab", "ab2", "aabb", "Error"],
+      "correctAnswer": "abab"
+    },
+    {
+      "language": "C++",
+      "codeSnippet": "#include <iostream>\nint main() {\n  int a = 7, b = 2;\n  std::cout << (a / b);\n  return 0;\n}",
+      "question": "What will be the output?",
+      "options": ["3", "3.5", "4", "Error"],
+      "correctAnswer": "3"
+    },
+    {
+      "language": "C",
+      "codeSnippet": "#include <stdio.h>\nint main() {\n  int x = 5;\n  printf(\"%d\", x++);\n  return 0;\n}",
+      "question": "What will be the output?",
+      "options": ["5", "6", "55", "Error"],
+      "correctAnswer": "5"
+    }
+  ]
+}

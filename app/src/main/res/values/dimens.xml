@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="output_quiz_stroke_width">2dp</dimen>
+
+    <dimen name="screen_padding_horizontal">24dp</dimen>
+    <dimen name="screen_padding_top">28dp</dimen>
+    <dimen name="screen_padding_bottom">20dp</dimen>
+    <dimen name="section_spacing_large">20dp</dimen>
+    <dimen name="section_spacing_medium">16dp</dimen>
+    <dimen name="section_spacing_small">10dp</dimen>
+    <dimen name="section_spacing_xs">8dp</dimen>
+    <dimen name="cta_vertical_gap">12dp</dimen>
+
+    <dimen name="language_card_corner">20dp</dimen>
+    <dimen name="language_card_spacing">14dp</dimen>
+    <dimen name="language_card_padding">16dp</dimen>
+    <dimen name="language_row_min_height">76dp</dimen>
+    <dimen name="language_icon_tile_size">40dp</dimen>
+    <dimen name="language_icon_tile_padding">6dp</dimen>
+    <dimen name="language_label_margin_start">12dp</dimen>
+    <dimen name="chevron_size">20dp</dimen>
+    <dimen name="progress_row_spacing">12dp</dimen>
+    <dimen name="progress_label_top">6dp</dimen>
+
+    <dimen name="content_card_corner">20dp</dimen>
+    <dimen name="content_card_padding">20dp</dimen>
+    <dimen name="content_card_margin">24dp</dimen>
+    <dimen name="content_card_margin_top">24dp</dimen>
+
+    <dimen name="button_min_height">52dp</dimen>
+    <dimen name="button_glow_stroke_width">1dp</dimen>
+</resources>

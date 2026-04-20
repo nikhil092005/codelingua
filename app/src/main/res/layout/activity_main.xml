@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+
+    <TextView
+        android:id="@+id/tvHeader"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/screen_padding_horizontal"
+        android:layout_marginTop="@dimen/screen_padding_top"
+        android:layout_marginEnd="@dimen/screen_padding_horizontal"
+        android:text="@string/languages_title"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvSubHeader"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/screen_padding_horizontal"
+        android:layout_marginTop="@dimen/section_spacing_xs"
+        android:layout_marginEnd="@dimen/screen_padding_horizontal"
+        android:text="@string/languages_subtitle"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvHeader" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnQuickOutputQuiz"
+        style="@style/Widget.CodeLingua.Button.Tonal"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/screen_padding_horizontal"
+        android:layout_marginTop="@dimen/section_spacing_small"
+        android:layout_marginEnd="@dimen/screen_padding_horizontal"
+        android:text="@string/output_quiz_cta"
+        android:textAllCaps="false"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvSubHeader" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnTopicQuiz"
+        style="@style/Widget.CodeLingua.Button.Outlined"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/screen_padding_horizontal"
+        android:layout_marginTop="@dimen/cta_vertical_gap"
+        android:layout_marginEnd="@dimen/screen_padding_horizontal"
+        android:text="@string/quiz_mcq_cta"
+        android:textAllCaps="false"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnQuickOutputQuiz" />
+
+    <LinearLayout
+        android:id="@+id/languageCardContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/screen_padding_horizontal"
+        android:layout_marginTop="@dimen/section_spacing_large"
+        android:layout_marginEnd="@dimen/screen_padding_horizontal"
+        android:layout_marginBottom="@dimen/screen_padding_bottom"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/section_spacing_xs"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnTopicQuiz">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardJava"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/language_card_spacing"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            app:cardBackgroundColor="@color/surface_container"
+            app:cardCornerRadius="@dimen/language_card_corner"
+            app:strokeColor="@color/outline_variant"
+            app:strokeWidth="1dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/language_row_min_height"
+                android:paddingStart="@dimen/language_card_padding"
+                android:paddingTop="@dimen/language_card_padding"
+                android:paddingEnd="@dimen/language_card_padding"
+                android:paddingBottom="@dimen/language_card_padding">
+
+                <ImageView
+                    android:id="@+id/iconJava"
+                    android:layout_width="@dimen/language_icon_tile_size"
+                    android:layout_height="@dimen/language_icon_tile_size"
+                    android:background="@drawable/bg_lang_icon_tile"
+                    android:contentDescription="@string/java"
+                    android:padding="@dimen/language_icon_tile_padding"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_lang_java"
+                    app:layout_constraintBottom_toBottomOf="@id/tvJava"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvJava"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/language_label_margin_start"
+                    android:text="@string/java"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toStartOf="@id/iconJavaNext"
+                    app:layout_constraintStart_toEndOf="@id/iconJava"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@+id/iconJavaNext"
+                    android:layout_width="@dimen/chevron_size"
+                    android:layout_height="@dimen/chevron_size"
+                    android:contentDescription="@string/open_topics"
+                    android:src="@drawable/ic_chevron_end"
+                    app:layout_constraintBottom_toBottomOf="@id/tvJava"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progressTopicsJava"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/progress_row_spacing"
+                    app:indicatorColor="?attr/colorPrimary"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvJava"
+                    app:trackColor="@color/surface_variant" />
+
+                <TextView
+                    android:id="@+id/tvTopicsProgressJava"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/progress_label_top"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/progressTopicsJava" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardPython"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/language_card_spacing"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            app:cardBackgroundColor="@color/surface_container"
+            app:cardCornerRadius="@dimen/language_card_corner"
+            app:strokeColor="@color/outline_variant"
+            app:strokeWidth="1dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/language_row_min_height"
+                android:paddingStart="@dimen/language_card_padding"
+                android:paddingTop="@dimen/language_card_padding"
+                android:paddingEnd="@dimen/language_card_padding"
+                android:paddingBottom="@dimen/language_card_padding">
+
+                <ImageView
+                    android:id="@+id/iconPython"
+                    android:layout_width="@dimen/language_icon_tile_size"
+                    android:layout_height="@dimen/language_icon_tile_size"
+                    android:background="@drawable/bg_lang_icon_tile"
+                    android:contentDescription="@string/python"
+                    android:padding="@dimen/language_icon_tile_padding"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_lang_python"
+                    app:layout_constraintBottom_toBottomOf="@id/tvPython"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvPython"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/language_label_margin_start"
+                    android:text="@string/python"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toStartOf="@id/iconPythonNext"
+                    app:layout_constraintStart_toEndOf="@id/iconPython"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@+id/iconPythonNext"
+                    android:layout_width="@dimen/chevron_size"
+                    android:layout_height="@dimen/chevron_size"
+                    android:contentDescription="@string/open_topics"
+                    android:src="@drawable/ic_chevron_end"
+                    app:layout_constraintBottom_toBottomOf="@id/tvPython"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progressTopicsPython"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/progress_row_spacing"
+                    app:indicatorColor="?attr/colorPrimary"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvPython"
+                    app:trackColor="@color/surface_variant" />
+
+                <TextView
+                    android:id="@+id/tvTopicsProgressPython"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/progress_label_top"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/progressTopicsPython" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardKotlin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/language_card_spacing"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            app:cardBackgroundColor="@color/surface_container"
+            app:cardCornerRadius="@dimen/language_card_corner"
+            app:strokeColor="@color/outline_variant"
+            app:strokeWidth="1dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/language_row_min_height"
+                android:paddingStart="@dimen/language_card_padding"
+                android:paddingTop="@dimen/language_card_padding"
+                android:paddingEnd="@dimen/language_card_padding"
+                android:paddingBottom="@dimen/language_card_padding">
+
+                <ImageView
+                    android:id="@+id/iconKotlin"
+                    android:layout_width="@dimen/language_icon_tile_size"
+                    android:layout_height="@dimen/language_icon_tile_size"
+                    android:background="@drawable/bg_lang_icon_tile"
+                    android:contentDescription="@string/kotlin"
+                    android:padding="@dimen/language_icon_tile_padding"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_lang_kotlin"
+                    app:layout_constraintBottom_toBottomOf="@id/tvKotlin"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvKotlin"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/language_label_margin_start"
+                    android:text="@string/kotlin"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toStartOf="@id/iconKotlinNext"
+                    app:layout_constraintStart_toEndOf="@id/iconKotlin"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@+id/iconKotlinNext"
+                    android:layout_width="@dimen/chevron_size"
+                    android:layout_height="@dimen/chevron_size"
+                    android:contentDescription="@string/open_topics"
+                    android:src="@drawable/ic_chevron_end"
+                    app:layout_constraintBottom_toBottomOf="@id/tvKotlin"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progressTopicsKotlin"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/progress_row_spacing"
+                    app:indicatorColor="?attr/colorPrimary"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvKotlin"
+                    app:trackColor="@color/surface_variant" />
+
+                <TextView
+                    android:id="@+id/tvTopicsProgressKotlin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/progress_label_top"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/progressTopicsKotlin" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardCpp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/language_card_spacing"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            app:cardBackgroundColor="@color/surface_container"
+            app:cardCornerRadius="@dimen/language_card_corner"
+            app:strokeColor="@color/outline_variant"
+            app:strokeWidth="1dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/language_row_min_height"
+                android:paddingStart="@dimen/language_card_padding"
+                android:paddingTop="@dimen/language_card_padding"
+                android:paddingEnd="@dimen/language_card_padding"
+                android:paddingBottom="@dimen/language_card_padding">
+
+                <ImageView
+                    android:id="@+id/iconCpp"
+                    android:layout_width="@dimen/language_icon_tile_size"
+                    android:layout_height="@dimen/language_icon_tile_size"
+                    android:background="@drawable/bg_lang_icon_tile"
+                    android:contentDescription="@string/cpp"
+                    android:padding="@dimen/language_icon_tile_padding"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_lang_cpp"
+                    app:layout_constraintBottom_toBottomOf="@id/tvCpp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvCpp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/language_label_margin_start"
+                    android:text="@string/cpp"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toStartOf="@id/iconCppNext"
+                    app:layout_constraintStart_toEndOf="@id/iconCpp"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@+id/iconCppNext"
+                    android:layout_width="@dimen/chevron_size"
+                    android:layout_height="@dimen/chevron_size"
+                    android:contentDescription="@string/open_topics"
+                    android:src="@drawable/ic_chevron_end"
+                    app:layout_constraintBottom_toBottomOf="@id/tvCpp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progressTopicsCpp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/progress_row_spacing"
+                    app:indicatorColor="?attr/colorPrimary"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvCpp"
+                    app:trackColor="@color/surface_variant" />
+
+                <TextView
+                    android:id="@+id/tvTopicsProgressCpp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/progress_label_top"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/progressTopicsCpp" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            app:cardBackgroundColor="@color/surface_container_high"
+            app:cardCornerRadius="@dimen/language_card_corner"
+            app:strokeColor="@color/outline"
+            app:strokeWidth="1dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/language_row_min_height"
+                android:paddingStart="@dimen/language_card_padding"
+                android:paddingTop="@dimen/language_card_padding"
+                android:paddingEnd="@dimen/language_card_padding"
+                android:paddingBottom="@dimen/language_card_padding">
+
+                <ImageView
+                    android:id="@+id/iconC"
+                    android:layout_width="@dimen/language_icon_tile_size"
+                    android:layout_height="@dimen/language_icon_tile_size"
+                    android:background="@drawable/bg_lang_icon_tile"
+                    android:contentDescription="@string/c_language"
+                    android:padding="@dimen/language_icon_tile_padding"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_lang_c"
+                    app:layout_constraintBottom_toBottomOf="@id/tvC"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvC"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/language_label_margin_start"
+                    android:text="@string/c_language"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toStartOf="@id/iconCNext"
+                    app:layout_constraintStart_toEndOf="@id/iconC"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@+id/iconCNext"
+                    android:layout_width="@dimen/chevron_size"
+                    android:layout_height="@dimen/chevron_size"
+                    android:contentDescription="@string/open_topics"
+                    android:src="@drawable/ic_chevron_end"
+                    app:layout_constraintBottom_toBottomOf="@id/tvC"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progressTopicsC"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/progress_row_spacing"
+                    app:indicatorColor="?attr/colorPrimary"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvC"
+                    app:trackColor="@color/surface_variant" />
+
+                <TextView
+                    android:id="@+id/tvTopicsProgressC"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/progress_label_top"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="12sp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/progressTopicsC" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

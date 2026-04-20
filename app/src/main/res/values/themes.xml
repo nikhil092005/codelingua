@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.CodeLingua" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/Animation.CodeLingua.Activity</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_secondary_container</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/on_background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.CodeLingua.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.CodeLingua.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.CodeLingua.Large</item>
+    </style>
+
+    <style name="ShapeAppearance.CodeLingua.Small" parent="ShapeAppearance.Material3.Corner.Medium">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.CodeLingua.Medium" parent="ShapeAppearance.Material3.Corner.Medium">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="ShapeAppearance.CodeLingua.Large" parent="ShapeAppearance.Material3.Corner.Large">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">22dp</item>
+    </style>
+
+    <style name="TextAppearance.CodeLingua.CodeBlock" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">monospace</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">@color/on_surface</item>
+    </style>
+
+    <style name="Animation.CodeLingua.Activity" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/codelingua_activity_open_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/codelingua_activity_open_exit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/codelingua_activity_close_enter</item>
+        <item name="android:activityCloseExitAnimation">@anim/codelingua_activity_close_exit</item>
+    </style>
+
+    <style name="Widget.CodeLingua.Button.Tonal.Base" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:stateListAnimator">@animator/codelingua_button_scale</item>
+        <item name="strokeColor">@color/primary_glow_stroke</item>
+        <item name="strokeWidth">@dimen/button_glow_stroke_width</item>
+        <item name="android:minHeight">@dimen/button_min_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="elevation">3dp</item>
+    </style>
+
+    <style name="Widget.CodeLingua.Button.Tonal" parent="Widget.CodeLingua.Button.Tonal.Base" />
+
+    <style name="Widget.CodeLingua.Button.Outlined.Base" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:stateListAnimator">@animator/codelingua_button_scale</item>
+        <item name="strokeColor">@color/outlined_button_stroke</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:minHeight">@dimen/button_min_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="elevation">1dp</item>
+    </style>
+
+    <style name="Widget.CodeLingua.Button.Outlined" parent="Widget.CodeLingua.Button.Outlined.Base" />
+
+</resources>
